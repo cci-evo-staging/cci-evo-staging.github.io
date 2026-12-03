@@ -1,0 +1,11 @@
+{
+  "environment": "staging",
+  "app_commit": "d32423a1841a679369065a2d0d8caa25175fa1bb",
+  "tooling_commit": "d32423a1841a679369065a2d0d8caa25175fa1bb",
+  "build_run": "47096145549",
+  "project_ref": "rahindpqzsrizmmmmfdo",
+  "csp": "connect-src 'self' https://rahindpqzsrizmmmmfdo.supabase.co wss://rahindpqzsrizmmmmfdo.supabase.co; img-src 'self' data: blob: https://rahindpqzsrizmmmmfdo.supabase.co; media-src 'self' blob: https://rahindpqzsrizmmmmfdo.supabase.co; frame-src 'self' blob:; worker-src 'self' blob:; form-action 'self'",
+  "hosting": "github-pages",
+  "hostname": "cci-evo-staging.github.io",
+  "built_at": "2026-12-03T11:30:28.460Z"
+}
